@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T17:28:26.768Z",
+  "updatedAt": "2027-01-01T23:41:38.877Z",
   "source": "mastercard",
   "page": "https://www.mastercard.com/global/en/personal/get-support/currency-exchange-rate-converter.html",
   "rates": {
     "JPY_HKD": {
       "rate": 0.0483505,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     "HKD_JPY": {
       "rate": 20.7758,
